@@ -44,8 +44,14 @@ The order in which you declare flags **does not matter**. The plugin looks for t
 ## Flags Forcing Format
 Since certain flags are only available for specific formats, the presence of any of these flags will force the format to align with their requirement.
 
-If you declare the `source-link` flag, the format will be forced to HTML.  
-If you declare the `source-url` flag, the format will be forced to plain text.
+These flags force the format in order of precedence, meaning that the highest priority flag to be encountered will force the format and ignore any other format-specific flags.
+
+Here are the flags and their forced format, in order of precedence.
+
+`source-link`: HTML  
+`source-url`: Plain text
+
+If you type `[cc-featured-image-caption source-link source-url]` you will get the HTML source link. If you type `[cc-featured-image-caption source-url source-link]` you will still get the HTML source link, since [the order of flags does not matter](#flag-order).
 
 ## Examples
 In case you're still lost after reading all of that, let's look at some examples to clarify.
