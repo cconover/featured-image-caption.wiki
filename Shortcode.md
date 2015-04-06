@@ -7,7 +7,7 @@ The shortcode can be used without any attributes:
 
     [cc-featured-image-caption]
 
-Which will output the full set of available caption information, including the source attribution link if specified. It will provide this information in full HTML markup, in keeping with [the plugin's HTML standard](html).
+Which will output the full set of available caption information, including the source attribution link if specified. It will provide this information in full HTML markup, in keeping with [the plugin's HTML standard](https://github.com/cconover/wp-featured-image-caption/wiki/HTML).
 
 # Formats
 You can get caption information in two formats: HTML and plain text. The shortcode defaults to HTML, but if you want plain text you can specify that using the `format="plaintext"` attribute:
