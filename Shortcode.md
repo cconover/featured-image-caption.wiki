@@ -53,7 +53,7 @@ Here are the flags and their forced format, in order of precedence.
 
 If you type `[cc-featured-image-caption source-link source-url]` you will get the HTML source link. If you type `[cc-featured-image-caption source-url source-link]` you will still get the HTML source link, since [the order of flags does not matter](#flag-order).
 
-## Examples
+# Examples
 In case you're still lost after reading all of that, let's look at some examples to clarify.
 
 Just the caption text in HTML format:
