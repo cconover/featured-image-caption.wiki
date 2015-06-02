@@ -11,5 +11,5 @@ If your theme does not support automatic captions as described, you have a coupl
 1. Use the [theme function](https://github.com/cconover/wp-featured-image-caption/wiki/Function-Reference#cc_featured_image_caption) provided by this plugin, and place it in your theme's code (or use a [child theme](https://codex.wordpress.org/Child_Themes)) where you would like the caption information to appear.
 2. Use the [shortcode](https://github.com/cconover/wp-featured-image-caption/wiki/Shortcode) to insert caption information into the post body.
 
-### Outdated version
+## Outdated version of WordPress and/or PHP
 If your version of WordPress or PHP is unsupported, the plugin will throw an error upon activation. If, however, you manage to activate the plugin despite this, check the debug information on the plugin settings page.
