@@ -1,4 +1,4 @@
-Featured Image Caption is a [WordPress plugin](https://wordpress.org/plugins/featured-image-caption/) to easily add and display a caption an source attribution for the featured image of a post or page.
+Featured Image Caption is a [WordPress plugin](https://wordpress.org/plugins/featured-image-caption/) to easily add and display a caption and source attribution for the featured image of a post or page.
 
 ## Usage
 [Shortcode](https://github.com/cconover/wp-featured-image-caption/wiki/Shortcode)  
