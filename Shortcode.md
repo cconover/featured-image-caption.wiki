@@ -1,18 +1,23 @@
 This plugin has a shortcode to insert caption information anywhere in a post. The shortcode's syntax is simple, with an emphasis on needing the least about of text possible.
 
-The shortcode is available as of version 0.6.0.
+# Deprecated Shortcode Name
+As of version 0.8.0, the old shortcode name `cc-featured-image-caption` has been deprecated and replaced with the name `ccfic`. This was done for a couple of reasons. First, WordPress documentation advises against the use of hyphens in shortcode names, so to keep with best practices a name without hyphens was chosen. Second, it's much easier to type the abbreviation when using the shortcode.
+
+No functionality or syntax has changed beyond the name. All attributes and flags still work the same as before.
+
+The legacy shortcode name `cc-featured-image-caption` still works, but you should expect it to be fully removed by version 1.0.0. Please update the shortcode name everywhere you use the shortcode.
 
 # Base Syntax
 The shortcode can be used without any attributes:
 
-    [cc-featured-image-caption]
+    [ccfic]
 
 Which will output the full set of available caption information, including the source attribution link if specified. It will provide this information in full HTML markup, in keeping with [the plugin's HTML standard](https://github.com/cconover/wp-featured-image-caption/wiki/HTML).
 
 # Formats
 You can get caption information in two formats: HTML and plain text. The shortcode defaults to HTML, but if you want plain text you can specify that using the `format="plaintext"` attribute:
 
-    [cc-featured-image-caption format="plaintext"]
+    [ccfic format="plaintext"]
 
 # Flags
 To keep the shortcode syntax simple, this shortcode uses abbreviated attributes to select specific caption data to output. That is, these attributes do not follow the key-value syntax, but instead use the declaration of the attribute itself as a selector. Because they are not written, nor do they behave, as attributes in the traditional manner, we refer to them as **flags**.
@@ -51,31 +56,31 @@ Here are the flags and their forced format, in order of precedence.
 `source-link`: HTML  
 `source-url`: Plain text
 
-If you type `[cc-featured-image-caption source-link source-url]` you will get the HTML source link. If you type `[cc-featured-image-caption source-url source-link]` you will still get the HTML source link, since [the order of flags does not matter](#flag-order).
+If you type `[ccfic source-link source-url]` you will get the HTML source link. If you type `[ccfic source-url source-link]` you will still get the HTML source link, since [the order of flags does not matter](#flag-order).
 
 # Examples
 In case you're still lost after reading all of that, let's look at some examples to clarify.
 
 Just the caption text in HTML format:
 
-    [cc-featured-image-caption caption-text]
+    [ccfic caption-text]
 
 Just the caption and source text, in HTML format:
 
-    [cc-featured-image-caption caption-text source-text]
+    [ccfic caption-text source-text]
 
 Just the source link (only available for HTML):
 
-    [cc-featured-image-caption source-link]
+    [ccfic source-link]
 
 Just the caption text, in plain text format:
 
-    [cc-featured-image-caption caption-text format="plaintext"]
+    [ccfic caption-text format="plaintext"]
 
 Just the source text, in plain text format:
 
-    [cc-featured-image-caption source-text format="plaintext"]
+    [ccfic source-text format="plaintext"]
 
 Just the source URL (only available for plain text):
 
-    [cc-featured-image-caption source-url]
+    [ccfic source-url]
