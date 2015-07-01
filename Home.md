@@ -4,7 +4,7 @@ Featured Image Caption is a [WordPress plugin](https://wordpress.org/plugins/fea
 [Shortcode](https://github.com/cconover/wp-featured-image-caption/wiki/Shortcode)  
 [Function Reference](https://github.com/cconover/wp-featured-image-caption/wiki/Function-Reference)  
 [Styling the caption HTML](https://github.com/cconover/wp-featured-image-caption/wiki/HTML)  
-[HTML in the caption text](https://github.com/cconover/wp-featured-image-caption/wiki/HTML-in-the-Caption-Text)
+[HTML in the caption text](https://github.com/cconover/wp-featured-image-caption/wiki/HTML#html-in-the-caption-text)
 
 ## Troubleshooting
 ["Automatic caption insertion" isn't working](https://github.com/cconover/wp-featured-image-caption/wiki/%22Automatic-caption-insertion%22-isn't-working)
