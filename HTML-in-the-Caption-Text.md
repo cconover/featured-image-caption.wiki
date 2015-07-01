@@ -1,1 +1,0 @@
-HTML tags can be used in the caption text the same as they can be in the WordPress editor.
