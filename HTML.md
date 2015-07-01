@@ -21,3 +21,6 @@ If you have a source attribution URL also, it will look like this:
     </div>
 
 If you have disabled the `<div>` container, everything inside the `<div>` will be the same but without the `<div>` around it.
+
+# HTML in the Caption Text
+HTML tags can be placed in the caption text the same as they can be in the WordPress editor. This allows you to add formatting to the text such as **bold** and _italic_, links, etc.
